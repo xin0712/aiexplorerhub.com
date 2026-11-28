@@ -52,6 +52,15 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           routeBasePath: '/_hidden-docs',
+          // 注意：exclude 会整体覆盖 Docusaurus 的 GlobExcludeDefault，
+          // 默认那四项必须原样带上，否则 '**/_*/**' 之类的既有排除会失效。
+          exclude: [
+            '**/_*.{js,jsx,ts,tsx,md,mdx}',
+            '**/_*/**',
+            '**/*.test.{js,jsx,ts,tsx}',
+            '**/__tests__/**',
+            '**/claude-code/**', // 内容尚未撰写，整块不生成页面
+          ],
         },
         blog: {
           showReadingTime: true,
@@ -129,7 +138,6 @@ const config: Config = {
       },
       items: [
         {to: '/_hidden-docs/agent/core-terms', label: 'Agent', position: 'left'},
-        {to: '/_hidden-docs/claude-code/basic', label: 'Claude Code', position: 'left'},
         {to: '/_hidden-docs/shuji/', label: 'Books', position: 'left'},
         {to: '/newsletter', label: 'Newsletter', position: 'left'},
         {to: '/blog', label: 'Blog', position: 'left'},
