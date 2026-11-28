@@ -1,0 +1,10 @@
+{
+  "label": "Models",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "title": "Models",
+    "slug": "/models",
+    "description": "每个模型的性能档位与价格，按文本 / 图片 / 视频分开，国内海外都有。还有一条新模型时间线。"
+  }
+}

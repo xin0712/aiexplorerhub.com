@@ -1,0 +1,22 @@
+---
+title: 图片模型
+sidebar_position: 3
+---
+
+import ModelTable from '@site/src/components/ModelTable';
+
+# 图片模型
+
+计价单位：**元 / 张**（订阅制的标月费）。
+
+<ModelTable modality="image" />
+
+## 说明
+
+- 图片模型的价差比文本大得多（最便宜的和最贵的能差两个数量级），**先用草稿档试提示词、定稿再换高质量档**是常规做法。
+- 「中文友好」这一档指的是**中文提示词的理解**——写中文物料时这个比参数多少更实际。
+
+:::tip 怎么选
+要**批量出中文物料** → `seedream`；要**写实、能接 API、还能本地部署** → `flux` 系列；
+要**最便宜地跑草稿** → `flux-schnell`。
+:::

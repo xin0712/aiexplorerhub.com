@@ -138,6 +138,7 @@ const config: Config = {
       },
       items: [
         {to: '/_hidden-docs/agent/core-terms', label: 'Agent', position: 'left'},
+        {to: '/_hidden-docs/models/overview', label: 'Models', position: 'left'},
         {to: '/_hidden-docs/shuji/', label: 'Books', position: 'left'},
         {to: '/newsletter', label: 'Newsletter', position: 'left'},
         {to: '/blog', label: 'Blog', position: 'left'},

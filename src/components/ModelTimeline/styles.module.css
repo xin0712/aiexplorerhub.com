@@ -1,0 +1,103 @@
+.timeline {
+  margin-top: 1rem;
+}
+
+.monthBlock {
+  margin-bottom: 1.5rem;
+}
+
+.month {
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid var(--ifm-color-primary, #2e8555);
+}
+
+.list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px dashed var(--ifm-table-border-color, #e3e3e3);
+}
+
+.date {
+  font-variant-numeric: tabular-nums;
+  color: var(--ifm-color-emphasis-700, #555);
+  min-width: 3.2rem;
+}
+
+.modelId {
+  font-weight: 600;
+}
+
+.tag {
+  font-size: 0.78rem;
+  padding: 0.05rem 0.45rem;
+  border-radius: 0.7rem;
+  background: var(--ifm-color-emphasis-200, #ebedf0);
+  color: var(--ifm-color-emphasis-800, #444);
+}
+
+.vendor {
+  color: var(--ifm-color-emphasis-700, #555);
+}
+
+.note {
+  color: var(--ifm-color-emphasis-600, #666);
+  font-size: 0.9rem;
+}
+
+.dateNote {
+  color: var(--ifm-color-emphasis-600, #666);
+  font-size: 0.82rem;
+}
+
+.source {
+  font-size: 0.8rem;
+  color: var(--ifm-color-primary, #2e8555);
+  text-decoration: none;
+  border-bottom: 1px dotted currentColor;
+}
+
+.source:hover {
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.undatedBlock {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--ifm-table-border-color, #e3e3e3);
+}
+
+.undatedTitle {
+  font-size: 1rem;
+  color: var(--ifm-color-emphasis-800, #444);
+  margin-bottom: 0.4rem;
+}
+
+.undatedHint {
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-600, #666);
+  margin-bottom: 0.6rem;
+}
+
+.emptyBox {
+  border-left: 4px solid var(--ifm-color-warning, #e6a700);
+  background: var(--ifm-color-emphasis-100, #f6f6f6);
+  padding: 0.9rem 1.1rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+}
+
+.emptyBox p:last-child {
+  margin-bottom: 0;
+}

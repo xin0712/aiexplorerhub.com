@@ -1,0 +1,18 @@
+---
+title: 新模型
+sidebar_position: 5
+---
+
+import ModelTimeline from '@site/src/components/ModelTimeline';
+
+# 新模型
+
+按**发布日期**倒序排列——最近出的在最上面。数据来自 `src/data/models.mjs` 里每条记录的 `releasedAt` 字段。
+
+<ModelTimeline />
+
+## 说明
+
+- 这个页面**不需要手工维护**：给某条模型记录填上 `releasedAt`，它就会自动出现在这里对应的月份下。
+- 对比表里加一个模型、这里多一条时间线，是**同一次改动**——不用维护两个地方。
+- 只列已收录的模型。有些模型发布后没进对比表（信息不足、已停服），这里就不会有。
