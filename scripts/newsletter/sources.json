@@ -1,0 +1,10 @@
+[
+  {"id":"openai","name":"OpenAI 官方公告","url":"https://openai.com/news/rss.xml","kind":"rss"},
+  {"id":"google","name":"Google AI 官方博客","url":"https://blog.google/technology/ai/rss/","kind":"rss"},
+  {"id":"deepseek","name":"DeepSeek 官方仓库","url":"https://api.github.com/repos/deepseek-ai/DeepSeek-V3/commits?per_page=10","kind":"github"},
+  {"id":"qwen","name":"Qwen 官方博客","url":"https://qwenlm.github.io/blog/index.xml","kind":"rss"},
+  {"id":"anthropic","name":"Anthropic 官方 SDK 更新","url":"https://api.github.com/repos/anthropics/anthropic-sdk-python/releases?per_page=10","kind":"github"},
+  {"id":"glm","name":"GLM 官方仓库","url":"https://api.github.com/repos/zai-org/GLM-4.5/commits?per_page=10","kind":"github"},
+  {"id":"kimi","name":"Kimi 官方仓库","url":"https://api.github.com/repos/MoonshotAI/Kimi-K2/commits?per_page=10","kind":"github"},
+  {"id":"langgraph","name":"LangGraph 官方更新","url":"https://api.github.com/repos/langchain-ai/langgraph/releases?per_page=10","kind":"github"}
+]

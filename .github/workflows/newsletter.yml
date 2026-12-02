@@ -1,0 +1,51 @@
+name: Daily newsletter draft
+on:
+  schedule:
+    - cron: '17 23 * * *' # 次日北京时间 07:17
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: newsletter-draft
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run newsletter:test
+      - name: Generate draft
+        run: npm run newsletter:generate
+        env:
+          NEWSLETTER_API_KEY: ${{ secrets.NEWSLETTER_API_KEY }}
+          NEWSLETTER_API_BASE: ${{ vars.NEWSLETTER_API_BASE }}
+          NEWSLETTER_MODEL: ${{ vars.NEWSLETTER_MODEL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Verify website build
+        run: npm run build
+      - name: Open review request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.NEWSLETTER_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+          branch: codex/newsletter-daily
+          add-paths: src/data/newsletter/issues.json
+          title: 'Newsletter：每日简报待审核'
+          commit-message: 'content: update daily newsletter draft'
+          body: |
+            自动采集官方来源并生成的简报，请在合并前检查：
+            - 原始来源是否支持摘要中的事实、日期与价格。
+            - 同一事件是否重复，今日重点是否有实际价值。
+            合并后由现有网站部署流程发布。生成日志和采集诊断见本次 Actions 的附件。
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: newsletter-collection
+          path: newsletter-output/
+          retention-days: 14

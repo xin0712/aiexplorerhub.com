@@ -1,0 +1,18 @@
+.page {max-width: 1120px;}
+.header {max-width: 760px; margin-bottom: 3rem;}
+.header h1 {font-size: clamp(2.2rem, 5vw, 3.4rem); letter-spacing: -.04em;}
+.eyebrow {font-size: .75rem; letter-spacing: .15em; color: var(--ifm-color-primary); font-weight: 700;}
+.muted {font-size: .88rem; color: var(--ifm-color-emphasis-700);}
+.layout {display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 3rem;}
+.card {padding: 1.5rem; margin: 1.25rem 0; border: 1px solid var(--ifm-color-emphasis-200); border-radius: 12px; background: var(--ifm-background-surface-color);}
+.card h3 {font-size: 1.3rem; line-height: 1.5;}
+.card p:last-child {margin-bottom: 0;}
+.featured {border-color: var(--ifm-color-primary); border-top-width: 4px;}
+.tag {font-size: .8rem; font-weight: 600; color: var(--ifm-color-primary);}
+.archive {border-left: 1px solid var(--ifm-color-emphasis-200); padding-left: 1.5rem;}
+.archive h2 {font-size: 1rem;}
+.archive a {display: block; margin: 1rem 0; font-size: .9rem;}
+.archive a[aria-current] {font-weight: 700;}
+.archive span {display: block; font-size: .8rem; color: var(--ifm-color-emphasis-700); margin-top: .25rem;}
+.empty {padding: 2.5rem; border: 1px dashed var(--ifm-color-emphasis-300); border-radius: 12px;}
+@media (max-width: 760px) {.layout {grid-template-columns: 1fr; gap: 1.5rem;} .archive {border-left: 0; border-top: 1px solid var(--ifm-color-emphasis-200); padding: 1.5rem 0 0;} .card {padding: 1.2rem;}}

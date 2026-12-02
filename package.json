@@ -15,7 +15,10 @@
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc",
     "ratings": "node scripts/fillRatings.cjs",
-    "recover:rumen": "node scripts/recoverFromBuild.cjs"
+    "recover:rumen": "node scripts/recoverFromBuild.cjs",
+    "newsletter:generate": "node scripts/newsletter/generate.mjs",
+    "newsletter:collect": "node scripts/newsletter/generate.mjs --collect-only",
+    "newsletter:test": "node --test scripts/newsletter/lib.test.mjs"
   },
   "dependencies": {
     "@docusaurus/core": "3.9.1",
@@ -33,6 +36,7 @@
     "@docusaurus/tsconfig": "3.9.1",
     "@docusaurus/types": "3.9.1",
     "@easyops-cn/docusaurus-search-local": "^0.52.1",
+    "fast-xml-parser": "^5.12.1",
     "typescript": "~5.6.2"
   },
   "browserslist": {
