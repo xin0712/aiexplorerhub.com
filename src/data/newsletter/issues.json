@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "date": "2026-12-02",
+    "title": "AI 工具与服务动态：会话工具支持并发执行",
+    "items": [
+      {
+        "title": "Anthropic SDK 增加会话工具并发能力",
+        "category": "Agent 与工具",
+        "summary": "Anthropic Python SDK v2.16.0 为会话工具运行器和环境 worker 增加 max_concurrent_calls，可设置并发上限或不设上限；默认仍为串行执行。更新还扩展了 Bash 工具的超时、取消和长输出处理行为。",
+        "whyItMatters": "使用会话工具的开发者可按工作负载配置并发，提升多个独立任务的处理效率；更完善的超时与输出管理也有助于构建更稳健的工具调用流程。",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
+        "source": "Anthropic 官方 SDK 更新",
+        "publishedAt": "2026-12-01T16:38:55.000Z"
+      },
+      {
+        "title": "OpenAI 与 AWS 扩大企业合作",
+        "category": "实际应用",
+        "summary": "OpenAI 宣布扩大与 AWS 的合作，目标是帮助企业加强网络防御，并将 AI 应用于生产环境。",
+        "whyItMatters": "关注企业级 AI 部署的团队可留意双方后续公布的服务与落地信息，评估其是否适用于网络安全和生产系统场景。",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-01T16:30:00.000Z"
+      },
+      {
+        "title": "Google 为搜索历史新增 AI 训练控制项",
+        "category": "实际应用",
+        "summary": "Google 推出一项数据设置，用户可选择不让自己的数据用于 AI 训练，同时保留搜索、地图和购物历史。",
+        "whyItMatters": "用户可以在继续使用相关历史记录功能的同时，单独管理数据是否用于 AI 训练。",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "source": "Google AI 官方博客",
+        "publishedAt": "2026-11-30T15:00:00.000Z"
+      },
+      {
+        "title": "LangGraph 修复工具事件流式输出",
+        "category": "Agent 与工具",
+        "summary": "LangGraph 1.2.25 修复了仅使用 stream_mode=\"tools\" 时无法实时流式传递工具事件的问题，并将 tools 纳入公开的 StreamMode 类型。",
+        "whyItMatters": "构建 LangGraph 应用的开发者可以更直接地订阅工具事件流，便于向界面展示工具执行过程或衔接后续处理。",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
+        "source": "LangGraph 官方更新",
+        "publishedAt": "2026-12-01T15:43:20.000Z"
+      }
+    ],
+    "collectedSources": {
+      "openai": "2026-12-02T03:57:24.493Z",
+      "google": "2026-12-02T03:57:24.493Z",
+      "deepseek": "2026-12-02T03:57:24.493Z",
+      "qwen": "2026-12-02T03:57:24.493Z",
+      "anthropic": "2026-12-02T03:57:24.493Z",
+      "glm": "2026-12-02T03:57:24.493Z",
+      "kimi": "2026-12-02T03:57:24.493Z",
+      "langgraph": "2026-12-02T03:57:24.493Z"
+    },
+    "collectionWarnings": [],
+    "collectedThrough": "2026-12-02T03:57:24.493Z",
+    "generatedAt": "2026-12-02T03:57:24.493Z"
+  }
+]
