@@ -1,5 +1,78 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Gemini API 支持对话中途更新指令与工具",
+    "items": [
+      {
+        "title": "Gemini API 可在对话中途调整指令和工具",
+        "category": "Agent 与工具",
+        "summary": "Google 为 Gemini API 增加在对话进行中更新系统指令和可用工具的能力，同时保留提示缓存。",
+        "whyItMatters": "开发者可以根据对话进展切换任务要求或工具配置，并保留缓存，有助于构建流程会动态变化的助手。",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "source": "Google AI 官方博客",
+        "publishedAt": "2026-12-03T18:00:00.000Z"
+      },
+      {
+        "title": "加州公共机构可申请 ChatGPT Enterprise 优惠",
+        "category": "实际应用",
+        "summary": "符合条件的加州州及地方机构可申请免按用户收取的月度平台费，并享受用量费用五折优惠。",
+        "whyItMatters": "为公共部门评估和部署企业版 AI 工具提供了明确的费用条件；具体资格和报价需向 OpenAI 申请确认。",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-04T16:00:00.000Z"
+      },
+      {
+        "title": "Intuit 与 OpenAI 推出复杂工作流安全工具 NightFalcon",
+        "category": "实际应用",
+        "summary": "Intuit 与 OpenAI 联合打造 NightFalcon，将 Intuit 的业务背景信息与 OpenAI 的网络安全能力结合，用于自动化调查并辅助制定补救措施。",
+        "whyItMatters": "展示 AI 如何参与企业安全事件调查和处置流程；公告未披露独立的效果评估数据。",
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-03T14:00:00.000Z"
+      },
+      {
+        "title": "OpenAI 介绍其对齐评估方法及局限",
+        "category": "模型动态",
+        "summary": "OpenAI 说明如何通过静态评测、训练和部署期间的监测，以及对抗性审计来衡量模型对齐，并讨论各方法能揭示什么、存在哪些不足。",
+        "whyItMatters": "有助于读者了解模型安全评估并非单一测试，也可作为审视相关评估报告和部署治理方案的参考。",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-03T12:00:00.000Z"
+      },
+      {
+        "title": "多家科技公司呼吁加快采用后量子密码标准",
+        "category": "实际应用",
+        "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 联合支持美国加快采用 NIST 后量子密码标准的呼吁。",
+        "whyItMatters": "为企业关注未来密码迁移提供了行业层面的信号，尤其适合安全团队据此跟踪标准采用与系统升级计划。",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-02T08:00:00.000Z"
+      },
+      {
+        "title": "OpenAI 研究企业对前沿推理模型的使用需求",
+        "category": "实际应用",
+        "summary": "OpenAI 经济研究团队分析企业对前沿推理模型的使用增长，以及不同岗位和能力领域的使用差异。",
+        "whyItMatters": "为企业观察 AI 在不同工作岗位中的应用方向提供参考；候选资料未提供具体量化结论。",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-02T20:00:00.000Z"
+      }
+    ],
+    "collectedSources": {
+      "openai": "2026-12-05T04:26:06.924Z",
+      "google": "2026-12-05T04:26:06.924Z",
+      "deepseek": "2026-12-05T04:26:06.924Z",
+      "qwen": "2026-12-05T04:26:06.924Z",
+      "anthropic": "2026-12-05T04:26:06.924Z",
+      "glm": "2026-12-05T04:26:06.924Z",
+      "kimi": "2026-12-05T04:26:06.924Z",
+      "langgraph": "2026-12-05T04:26:06.924Z"
+    },
+    "collectionWarnings": [],
+    "collectedThrough": "2026-12-05T04:26:06.924Z",
+    "generatedAt": "2026-12-05T04:26:06.924Z"
+  },
+  {
     "date": "2026-12-02",
     "title": "AI 工具与服务动态：会话工具支持并发执行",
     "items": [
