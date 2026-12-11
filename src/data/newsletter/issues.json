@@ -1,5 +1,78 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "AI分子结构评测、内容溯源与语音搜索更新",
+    "items": [
+      {
+        "title": "OpenAI与Ligo Biosciences发布冷冻电镜AI评测基准",
+        "category": "实际应用",
+        "summary": "双方构建 CryoAnalysisBench，包含100项冷冻电镜任务，用于测试AI重建分子结构的表现。公告称，GPT-6.2 Astra在部分较简单结构任务中达到专家水平。",
+        "whyItMatters": "研究人员可用该基准评估AI在分子结构分析中的适用范围；结果也提示，使用时应区分简单任务与更复杂结构。",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-10T08:00:00.000Z"
+      },
+      {
+        "title": "Google为SynthID Detector增加内容凭证检查与Verify AI API",
+        "category": "实际应用",
+        "summary": "Google更新 SynthID Detector，使其能够检查 C2PA Content Credentials，并推出 Verify AI API。",
+        "whyItMatters": "内容平台和开发者可借助内容凭证及接口核验内容的相关标记信息，为AI内容识别与溯源工作提供工具。",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "source": "Google AI 官方博客",
+        "publishedAt": "2026-12-10T17:00:00.000Z"
+      },
+      {
+        "title": "Google Search Live语音对话加入视觉回答",
+        "category": "实际应用",
+        "summary": "Google为 Search Live 增加视觉回答，用于配合用户的语音对话。",
+        "whyItMatters": "用户在语音搜索时可同时获得视觉信息支持，适用于需要边听边看的查询场景。",
+        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+        "source": "Google AI 官方博客",
+        "publishedAt": "2026-12-10T17:00:00.000Z"
+      },
+      {
+        "title": "OpenAI与Moonshot合作加强ChatGPT暴力伤害预防",
+        "category": "实际应用",
+        "summary": "双方宣布通过聊天内警示和临时暂停账户等措施，加强对暴力相关伤害的预防。",
+        "whyItMatters": "这类措施展示了平台如何在对话过程中介入潜在风险，有助于关注AI服务安全治理的读者了解实际做法。",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-09T18:00:00.000Z"
+      },
+      {
+        "title": "LangGraph 1.3.2加入TranscriptChannel并支持Pregel接入",
+        "category": "Agent 与工具",
+        "summary": "LangGraph 1.3.2加入 TranscriptChannel，并将其接入 Pregel；更新还修复了子图排空后安全恢复执行的问题。",
+        "whyItMatters": "构建基于LangGraph的Agent流程时，开发者可关注新增的对话记录通道及恢复执行修复，以便改进流程状态管理。",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.2",
+        "source": "LangGraph 官方更新",
+        "publishedAt": "2026-12-10T17:48:10.000Z"
+      },
+      {
+        "title": "Google Playground扩展至更多国家和语言",
+        "category": "实际应用",
+        "summary": "Google Playground扩展至30多个新国家和40多种语言，用户可在浏览器中创建并分享游戏，无需编写代码。",
+        "whyItMatters": "更多地区和语言的用户可直接用浏览器制作、分享小游戏，适合快速尝试互动内容创作。",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+        "source": "Google AI 官方博客",
+        "publishedAt": "2026-12-10T17:00:00.000Z"
+      }
+    ],
+    "collectedSources": {
+      "openai": "2026-12-11T12:05:20.685Z",
+      "google": "2026-12-11T12:05:20.685Z",
+      "deepseek": "2026-12-11T12:05:20.685Z",
+      "qwen": "2026-12-11T12:05:20.685Z",
+      "anthropic": "2026-12-11T12:05:20.685Z",
+      "glm": "2026-12-11T12:05:20.685Z",
+      "kimi": "2026-12-11T12:05:20.685Z",
+      "langgraph": "2026-12-11T12:05:20.685Z"
+    },
+    "collectionWarnings": [],
+    "collectedThrough": "2026-12-11T12:05:20.685Z",
+    "generatedAt": "2026-12-11T12:05:20.685Z"
+  },
+  {
     "date": "2026-12-02",
     "title": "AI 工具与服务动态：会话工具支持并发执行",
     "items": [
