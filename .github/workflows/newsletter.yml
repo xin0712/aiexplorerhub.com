@@ -1,18 +1,23 @@
-name: Daily newsletter draft
+name: Daily newsletter publish
 on:
   schedule:
-    - cron: '17 23 * * *' # 次日北京时间 07:17
+    # 两个错峰入口；日级幂等和 concurrency 避免重复发布。
+    - cron: '17 23 * * *' # 北京时间 07:17
+    - cron: '17 1 * * *'  # 北京时间 09:17，作为补跑窗口
+    - cron: '17 3 * * *'  # 北京时间 11:17，再补跑一次
   workflow_dispatch:
 permissions:
   contents: write
   pull-requests: write
+  statuses: read
+  checks: read
 concurrency:
-  group: newsletter-draft
+  group: newsletter-daily-publish
   cancel-in-progress: false
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,28 +26,34 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run newsletter:test
-      - name: Generate draft
+      - name: Generate today's issue
         run: npm run newsletter:generate
         env:
           NEWSLETTER_API_KEY: ${{ secrets.NEWSLETTER_API_KEY }}
           NEWSLETTER_API_BASE: ${{ vars.NEWSLETTER_API_BASE }}
           NEWSLETTER_MODEL: ${{ vars.NEWSLETTER_MODEL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Verify website build
+      - name: Verify production build
         run: npm run build
-      - name: Open review request
+      - name: Open publication pull request
+        id: cpr
         uses: peter-evans/create-pull-request@v7
         with:
           token: ${{ secrets.NEWSLETTER_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
           branch: codex/newsletter-daily
           add-paths: src/data/newsletter/issues.json
-          title: 'Newsletter：每日简报待审核'
-          commit-message: 'content: update daily newsletter draft'
+          title: 'Newsletter：每日简报自动发布'
+          commit-message: 'content: publish daily newsletter issue'
           body: |
-            自动采集官方来源并生成的简报，请在合并前检查：
-            - 原始来源是否支持摘要中的事实、日期与价格。
-            - 同一事件是否重复，今日重点是否有实际价值。
-            合并后由现有网站部署流程发布。生成日志和采集诊断见本次 Actions 的附件。
+            自动生成的每日简报。先由 Vercel 创建 Preview 部署；仅当预览构建成功、且本 PR 只修改期刊数据文件时，工作流才会自动合并发布。
+
+            预览链接见 Vercel bot 评论。失败或超时会保持 PR 未合并。
+      - name: Wait for successful Vercel preview and merge
+        if: steps.cpr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ secrets.NEWSLETTER_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ steps.cpr.outputs.pull-request-number }}
+        run: node scripts/newsletter/merge-after-preview.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
