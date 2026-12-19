@@ -1,5 +1,78 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "AI 日报：实时视频交互与研究、创作代理进展",
+    "items": [
+      {
+        "title": "GPT-Live-1.2 支持全双工视频交互",
+        "category": "模型动态",
+        "summary": "OpenAI 表示，GPT-Live-1.2 将全双工视频带入 ChatGPT 和 OpenAI API：模型可在用户分享视频的同时听取并实时回应。",
+        "whyItMatters": "适合需要边展示现场画面边提问的场景，例如远程讲解、设备排查或实时协助；开发者也可据此构建视频交互应用。",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-18T08:00:00.000Z"
+      },
+      {
+        "title": "OpenAI 研究 Codex 执行研究任务时的人类监督",
+        "category": "Agent 与工具",
+        "summary": "OpenAI 发布对 AI 参与研究过程的人类监督测量，关注 Codex 在设计实验时作出的决策，以及研究人员能否识别这些决策。",
+        "whyItMatters": "研究团队可参考这类监督指标，检查代理在哪些环节需要人工复核，避免把实验设计过程当作不可见的自动化步骤。",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-18T11:30:00.000Z"
+      },
+      {
+        "title": "ChatGPT 智能界面采用新的响应格式与渲染架构",
+        "category": "实际应用",
+        "summary": "OpenAI 介绍 ChatGPT Intelligent UI 的构建方式，涉及新的响应格式、服务端编译器、客户端运行时及平台原生渲染器。",
+        "whyItMatters": "对开发者而言，这提供了把模型响应转换为交互界面的实现思路；对用户而言，意味着模型输出可以不止是文本，也能以适配平台的界面呈现。",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-18T08:00:00.000Z"
+      },
+      {
+        "title": "Google Flow 开始测试创作代理预览版",
+        "category": "Agent 与工具",
+        "summary": "Google Flow 的实验性代理预览版面向 AI Ultra 用户，帮助用户在同一工作区把创意简报转成多镜头视频。",
+        "whyItMatters": "视频创作者可在一个工作区从需求推进到成片，减少在创意说明与镜头制作之间来回切换；目前仍是实验预览。",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+        "source": "Google AI 官方博客",
+        "publishedAt": "2026-12-15T18:00:00.000Z"
+      },
+      {
+        "title": "Meesho 用 Codex 辅助审查低风险代码变更",
+        "category": "实际应用",
+        "summary": "Meesho 分享其代码审查系统的做法：系统检查有明确依据的 bug，并把风险较高的变更标记给人工审查；该系统使用 GPT‑6.1 Sol 和 Codex SDK。",
+        "whyItMatters": "工程团队可以借鉴按风险分流的审查流程，让自动化优先处理低风险检查，同时把需要判断的改动留给开发者。",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-15T08:00:00.000Z"
+      },
+      {
+        "title": "Google 推出面向网络防御的 Gemini Titanium",
+        "category": "模型动态",
+        "summary": "Google 将 Gemini Titanium 介绍为面向网络防御的前沿模型，并称其在网络安全防御任务上具备先进表现。",
+        "whyItMatters": "安全团队可关注此类模型在防御工作中的应用方向，例如辅助处理安全任务；候选资料未提供具体能力细节或测试数据。",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "source": "Google AI 官方博客",
+        "publishedAt": "2026-12-16T16:00:00.000Z"
+      }
+    ],
+    "collectedSources": {
+      "openai": "2026-12-19T02:16:35.641Z",
+      "google": "2026-12-19T02:16:35.641Z",
+      "deepseek": "2026-12-19T02:16:35.641Z",
+      "qwen": "2026-12-19T02:16:35.641Z",
+      "anthropic": "2026-12-19T02:16:35.641Z",
+      "glm": "2026-12-19T02:16:35.641Z",
+      "kimi": "2026-12-19T02:16:35.641Z",
+      "langgraph": "2026-12-19T02:16:35.641Z"
+    },
+    "collectionWarnings": [],
+    "collectedThrough": "2026-12-19T02:16:35.641Z",
+    "generatedAt": "2026-12-19T02:16:35.641Z"
+  },
+  {
     "date": "2026-12-02",
     "title": "AI 工具与服务动态：会话工具支持并发执行",
     "items": [
