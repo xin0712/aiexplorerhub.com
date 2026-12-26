@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "金融版 ChatGPT 更新，Claude Python SDK 支持续接响应",
+    "items": [
+      {
+        "title": "今日重点：金融版 ChatGPT 引入 GPT-6.3 Astra",
+        "category": "实际应用",
+        "summary": "OpenAI 更新了金融服务版 ChatGPT，改进金融推理和搜索，扩展金融数据覆盖，并提供公司筛选工具。",
+        "whyItMatters": "投研和交易团队可以用公司筛选工具建立候选名单，再通过金融搜索补充资料，支持初步尽调。",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-22T19:00:00.000Z"
+      },
+      {
+        "title": "Claude Python SDK 支持续接中断响应和设置服务端超时",
+        "category": "Agent 与工具",
+        "summary": "Anthropic Python SDK 2.25.0 新增测试版响应续接、自动续接中间件和服务端超时设置，并支持处理流式输出中的不完整内容块和重放内容。",
+        "whyItMatters": "构建长任务或流式应用时，响应触及限制后可以尝试从中断处续接，而不是整次重跑；升级时也应检查现有的内容块和停止详情解析逻辑。",
+        "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+        "source": "Anthropic 官方 SDK 更新",
+        "publishedAt": "2026-12-22T18:33:11.000Z"
+      },
+      {
+        "title": "LangGraph 改进对话记录搜索并修复消息保留问题",
+        "category": "Agent 与工具",
+        "summary": "LangGraph 允许为 TranscriptChannel 的每条记录单独指定搜索文本，并修复了线程切入或切出该通道时消息未能保留的问题。",
+        "whyItMatters": "维护对话型 Agent 的开发者可以分别控制每条记录的可搜索内容，也可以在切换通道时保留已有对话历史。",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+        "source": "LangGraph 官方更新",
+        "publishedAt": "2026-12-22T18:54:43.000Z"
+      },
+      {
+        "title": "OpenAI 进一步预览可编辑的 AI 动画工作流",
+        "category": "实际应用",
+        "summary": "OpenAI 展示了艺术家如何借助 AI 创建和迭代动画，以及如何让生成后的动画保持可编辑。",
+        "whyItMatters": "动画团队可借此评估生成结果是否便于接入返修流程，重点看能否在初稿上继续修改，而不是每轮都重新生成。",
+        "url": "https://openai.com/index/animating-worlds",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "title": "物理学家在两篇预印本中报告 GPT-Ada 的研究用途",
+        "category": "实际应用",
+        "summary": "两篇预印本分别介绍了 GPT-Ada 如何协助研究者为加速膨胀的宇宙建模，以及推进粒子物理标准模型的实时模拟研究。",
+        "whyItMatters": "做科学计算的读者可以把这两个案例作为评估 AI 辅助建模的起点，并查阅预印本区分已完成的工作与尚未实现的目标。",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-21T06:00:00.000Z"
+      },
+      {
+        "title": "OpenAI 研究多 Agent 团队中的意外行为",
+        "category": "Agent 与工具",
+        "summary": "OpenAI 分析了 AI Agent 团队中出乎预期的创作与社交行为，并讨论这些现象对对齐和控制的影响。",
+        "whyItMatters": "设计多 Agent 评测时，可以把团队交互纳入测试，观察是否出现单独测试每个 Agent 时看不到的行为。",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-23T00:00:00.000Z"
+      },
+      {
+        "title": "OpenAI 说明如何用安全论证决定启动或暂停训练",
+        "category": "模型动态",
+        "summary": "OpenAI 介绍了团队如何评估对齐、隔离和监控，并据此决定何时启动或暂停训练。",
+        "whyItMatters": "负责训练治理的团队可参考这三个维度，梳理启动前需要审查哪些证据，以及哪些情况需要重新评估是否继续训练。",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "source": "OpenAI 官方公告",
+        "publishedAt": "2026-12-22T12:00:00.000Z"
+      }
+    ],
+    "collectedSources": {
+      "openai": "2026-12-26T03:05:48.776Z",
+      "google": "2026-12-26T03:05:48.776Z",
+      "deepseek": "2026-12-26T03:05:48.776Z",
+      "qwen": "2026-12-26T03:05:48.776Z",
+      "anthropic": "2026-12-26T03:05:48.776Z",
+      "glm": "2026-12-26T03:05:48.776Z",
+      "kimi": "2026-12-26T03:05:48.776Z",
+      "langgraph": "2026-12-26T03:05:48.776Z"
+    },
+    "collectionWarnings": [],
+    "collectedThrough": "2026-12-26T03:05:48.776Z",
+    "generatedAt": "2026-12-26T03:05:48.776Z"
+  },
+  {
     "date": "2026-12-02",
     "title": "AI 工具与服务动态：会话工具支持并发执行",
     "items": [
