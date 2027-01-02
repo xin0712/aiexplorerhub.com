@@ -1,5 +1,33 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "LangGraph 改进 PostgreSQL 检查点清理",
+    "items": [
+      {
+        "title": "LangGraph 的 PostgreSQL 检查点组件支持清理使用 DeltaChannel 的线程",
+        "category": "Agent 与工具",
+        "summary": "LangGraph 的 PostgreSQL 检查点组件在 3.3.1 版中新增了对使用 DeltaChannel 的线程的清理支持。",
+        "whyItMatters": "如果你的 Agent 用 PostgreSQL 保存工作流状态，现在可以把使用 DeltaChannel 的线程也纳入检查点清理流程，便于管理长期运行积累的历史状态。",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+        "source": "LangGraph 官方更新",
+        "publishedAt": "2026-12-29T05:17:54.000Z"
+      }
+    ],
+    "collectedSources": {
+      "openai": "2027-01-02T03:32:10.666Z",
+      "google": "2027-01-02T03:32:10.666Z",
+      "deepseek": "2027-01-02T03:32:10.666Z",
+      "qwen": "2027-01-02T03:32:10.666Z",
+      "anthropic": "2027-01-02T03:32:10.666Z",
+      "glm": "2027-01-02T03:32:10.666Z",
+      "kimi": "2027-01-02T03:32:10.666Z",
+      "langgraph": "2027-01-02T03:32:10.666Z"
+    },
+    "collectionWarnings": [],
+    "collectedThrough": "2027-01-02T03:32:10.666Z",
+    "generatedAt": "2027-01-02T03:32:10.666Z"
+  },
+  {
     "date": "2026-12-02",
     "title": "AI 工具与服务动态：会话工具支持并发执行",
     "items": [
